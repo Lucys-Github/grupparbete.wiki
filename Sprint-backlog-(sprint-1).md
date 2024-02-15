@@ -1,1 +1,0 @@
-Sprint backlog (sprint 1)
