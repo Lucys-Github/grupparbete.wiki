@@ -1,26 +1,39 @@
-# Sprint backlog (sprint 1)
-Resources
+# product backlog 
+
+## Sprint 1
+* Components
+> * Nav
+> * Footer
+> * Cards
+> * Store Filter
+> * Product Page
+> * Checkout
+
 * Router
-* Pinia 
-* JSON 
-* Css general style 
+> * individual view files
 
-Pages
-* Home View
-* Login page
-* Product page
-* Search view
-* Favs
-* Checkout
-* shopping-cart
+* Resources
+> * Router: Individual view files
+> * Json: make up fictional products
+> * Style guide
+> * Set up Pinia
 
-Components
-* nav
-* search bar
-* footer
-* cards
-* hero
-* shopping-cart
+* Wireframing
 
-Optionals
-* store filters
+## Sprint 2
+* Pages
+> * Home View
+> * Search View
+
+* Components
+> * Search Bar
+> * Hero
+> * Shopping-cart
+
+* Style
+> * Tailwind CSS
+> * Figma Mockup
+
+### Maybe (if time)
+* Authentication: firebase? Dependency?
+
