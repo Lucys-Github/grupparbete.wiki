@@ -1,15 +1,15 @@
 # product backlog 
 
-## User stories for sprint 1:
-
-
 ## Sprint 1
 * Components
 > * Navbar (del 1)
 > * Footer
 > * Cards
-> * Store Filter
-> * Product Page
+> * Store Filter 
+> > User story: Som användare vill man kunna se alla produkter inom en specifik kategori för att kunna välja från den kategorin
+
+* Product page
+> > User story: Som användare vill man kunna se mer detaljer om produkten som man är intresserad av för att kunna göra ett mer informerat köp.
 
 * Router
 > * individual view files
