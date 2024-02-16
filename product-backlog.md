@@ -5,12 +5,11 @@
 
 ## Sprint 1
 * Components
-> * Nav
+> * Navbar (del 1)
 > * Footer
 > * Cards
 > * Store Filter
 > * Product Page
-> * Checkout
 
 * Router
 > * individual view files
@@ -29,9 +28,11 @@
 > * Search View
 
 * Components
+> * Navbar (Del 2)
 > * Search Bar
 > * Hero
 > * Shopping-cart
+> * To checkout button
 
 * Style
 > * Tailwind CSS
@@ -39,4 +40,5 @@
 
 ### Maybe (if time)
 * Authentication: firebase? Dependency?
+*Checkout page
 
